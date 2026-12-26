@@ -1,6 +1,14 @@
 # OneMi
 
-**One config, three devices. AI-first proxy architecture for Clash Verge / ClashMeta / Shadowrocket.**
+OneMi is a shared network configuration for Windows, Android and iPhone. It organizes service rules, connection policies and device settings in a single project.
+
+### Service groups
+
+Twelve groups separate services such as AI assistants, programming tools, notes and messaging. Each group has its own connection policy.
+
+### Device profiles
+
+The Windows profile targets Clash Verge Rev, the Android profile targets Clash Meta and the iPhone profiles target Shadowrocket. The generator keeps common rules together and writes platform settings separately.
 
 > **English** | [中文](README_CN.md)
 
@@ -19,11 +27,8 @@ OneMi/
 
 ---
 
-## What is OneMi?
-
-OneMi is a **single-config, multi-device AI proxy architecture**. You write the rules once, run a script, and get optimized configs for Windows, Android, and iPhone — all sharing the same 12-group, 154-rule architecture tuned specifically for AI services.
-
-### Why not just use someone else's Clash config?
+<details>
+<summary>Compatibility notes</summary>
 
 Most Clash configs treat AI services like any other website — throw them in a generic "proxy" group and hope for the best. OneMi is built from hundreds of hours of real debugging:
 
@@ -36,6 +41,8 @@ Most Clash configs treat AI services like any other website — throw them in a 
 Full details in [`docs/pitfalls.md`](docs/pitfalls.md).
 
 ---
+
+</details>
 
 ## The 12-Group Architecture
 
