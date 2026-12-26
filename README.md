@@ -61,7 +61,7 @@ Full details in [`docs/pitfalls.md`](docs/pitfalls.md).
 | 11 | **Shopping** | fallback | Amazon, eBay, Zara | E-commerce geo-blocking |
 | 12 | **Proxy** | url-test | Everything else | Fallback |
 
-### Why `fallback` instead of `url-test` for AI?
+### Connection policies for AI services
 
 | | `url-test` | `fallback` |
 |---|---|---|
@@ -105,7 +105,7 @@ clash-ai generate --config ~/.config/clash/config.yaml --output optimized.yaml
 
 ---
 
-## What's in the config? (2026 best practices)
+## Configuration layers
 
 ### Engine-level optimizations
 
@@ -227,7 +227,7 @@ clash-ai full --config config.yaml --proxy http://127.0.0.1:7897
 
 ---
 
-## Who is this for?
+## Deployment profiles
 
 - ✅ You use **Clash/mihomo/ClashMeta/Shadowrocket** with multiple nodes
 - ✅ You access **AI services** (ChatGPT, Claude, Gemini) and need them to **just work**
