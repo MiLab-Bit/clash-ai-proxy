@@ -1,6 +1,14 @@
 # OneMi
 
-**一套配置，三端通用。专为 AI 服务优化的 Clash 代理架构。**
+OneMi 是一套跨设备的网络配置，包含共用的服务分类、连接策略和各设备独立的配置文件。
+
+### 服务分组
+
+十二个策略组分别管理智能助手、编程工具、笔记、通信等服务。每一组保留自己的连接策略，同一套分类在三端沿用。
+
+### 设备配置
+
+Windows 版对应 Clash Verge Rev，安卓版对应 Clash Meta，iPhone 版对应 Shadowrocket。生成脚本维护共用规则，各平台的文件格式和专属设置分开保存。
 
 [![Python 3.8+](https://img.shields.io/badge/Python-3.8+-blue.svg)](https://www.python.org/downloads/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
@@ -22,11 +30,8 @@ OneMi/
 
 ---
 
-## 这是什么？
-
-OneMi 是一套**单源多端、AI 优先**的 Clash 代理配置架构。写一次规则，跑一个脚本，就能生成 Windows、安卓、iPhone 三端配置——共享同一套 12 策略组、150+ 条规则的架构，专门为 AI 服务调优。
-
-### 为什么不直接用别人的 Clash 配置？
+<details>
+<summary>兼容性记录</summary>
 
 大多数 Clash 配置把 AI 服务当普通网站对待——扔进一个通用"代理"组就完事。OneMi 是基于上百小时真实调试经验构建的：
 
@@ -39,6 +44,8 @@ OneMi 是一套**单源多端、AI 优先**的 Clash 代理配置架构。写一
 详见 [`docs/pitfalls.md`](docs/pitfalls.md)。
 
 ---
+
+</details>
 
 ## 12 策略组架构
 
