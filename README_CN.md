@@ -64,7 +64,7 @@ OneMi/
 | 11 | **Shopping** | fallback | Amazon、eBay、Zara | 电商地区限制 |
 | 12 | **Proxy** | url-test | 其他所有流量 | 兜底 |
 
-### 为什么 AI 用 fallback 而不是 url-test？
+### 智能服务的连接策略
 
 | | `url-test` | `fallback` |
 |---|---|---|
@@ -124,7 +124,7 @@ clash-ai generate --config config.yaml --output optimized.yaml
 
 ---
 
-## 配置里有什么？（2026 年最佳实践）
+## 配置层次
 
 ### 引擎级优化
 
@@ -270,7 +270,7 @@ clash-ai full --config config.yaml --proxy http://127.0.0.1:7897
 
 ---
 
-## 适合谁用？
+## 使用场景
 
 - ✅ 你用 **Clash / mihomo / ClashMeta / Shadowrocket** 且有多个节点
 - ✅ 你访问 **AI 服务**（ChatGPT、Claude、Gemini）需要**稳定可用**
